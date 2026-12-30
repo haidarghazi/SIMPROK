@@ -9,7 +9,6 @@ import logoWhite from '../assets/logo-saung-white.png';
  */
 export function SaungLogo({ size = 28, variant = 'light' }) {
   const src = variant === 'dark' ? logoWhite : logoColor;
-  const height = Math.round(size * 1.45);
 
   return (
     <div className="brand-logo" aria-label="saungdigital.id">
@@ -17,7 +16,7 @@ export function SaungLogo({ size = 28, variant = 'light' }) {
         src={src}
         alt="saungdigital.id"
         className="brand-logo-img"
-        style={{ height: `${height}px` }}
+        style={{ height: `${size}px` }}
       />
     </div>
   );
